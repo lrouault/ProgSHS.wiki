@@ -1,5 +1,3 @@
-# REGLE DE CODAGE:
-
 ## .f90 en général :
 - Lister tous les modules importés (use … / use …)
 - En commentaire en haut, description du module +liste des fonctions contenues
