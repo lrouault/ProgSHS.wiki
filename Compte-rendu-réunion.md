@@ -1,0 +1,27 @@
+# 20 / 10 / 2016
+## Matériau:
+- 2 Matériaux avant et après le front
+- Propriétés qui varient en fct de la température
+
+## Modèle:
+- Implicite 
+- Volume finie
+- Conditions aux bords
+-> Dans la matrice / vecteur conditions aux bords
+
+## Parallèlisation:
+- Pk pas partager en ligne pour équilibrer les charges
+
+## AMR:
+- AMR front tracking (lien:...)
+- Remailler de 2 niveaux (plus devient compliqué)
+
+## Idée de planning:
+- Base de code propre
+- Séparer le travail (un qui cherche à //, autre recherche sur AMR)
+
+## A Faire:
+- Base de code propre (implicite / VF) (Tout le monde) + Validation
+- Trouver les lois d'évolution des propriétés des matériaux OU valeurs en différentes température et fonction interpolation
+
+
