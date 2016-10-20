@@ -1,6 +1,7 @@
 ## .f90 en général :
 - Lister tous les modules importés (use … / use …)
 - En commentaire en haut, description du module +liste des fonctions contenues
+- Implicit none seulement en début de module
 
 ## Modules :
 - Nommer mod_xxx.f90
@@ -14,4 +15,5 @@
 
 ## Fonction/Boucle/Condition :
 - Tout en minuscule (fonction aussi??)
-- Séparation !****! entre les subroutines
+- Séparation !****! entre les sub/fct
+- Espace après le début et avant la fin d'une subroutine
