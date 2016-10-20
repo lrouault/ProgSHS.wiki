@@ -23,6 +23,7 @@
 ## A Faire:
 - (TOUS) Base de code propre (implicite / VF) + Validation
 - (TOUS) Trouver les lois d'évolution des propriétés des matériaux OU valeurs en différentes température et fonction interpolation
+- (TOUS) Calcul des condition limites
 - (TOUS) Réfléchir si on préfère se pencher "plus" sur AMR ou //
 - (LAURENT) Température adiabatique
 
