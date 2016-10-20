@@ -14,3 +14,4 @@
 
 ## Fonction/Boucle/Condition :
 - Tout en minuscule (fonction aussi??)
+- Séparation !****! entre les subroutines
