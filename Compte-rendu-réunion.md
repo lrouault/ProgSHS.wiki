@@ -21,7 +21,9 @@
 - Séparer le travail (un qui cherche à //, autre recherche sur AMR)
 
 ## A Faire:
-- Base de code propre (implicite / VF) (Tout le monde) + Validation
-- Trouver les lois d'évolution des propriétés des matériaux OU valeurs en différentes température et fonction interpolation
+- (TOUS) Base de code propre (implicite / VF) + Validation
+- (TOUS) Trouver les lois d'évolution des propriétés des matériaux OU valeurs en différentes température et fonction interpolation
+- (TOUS) Réfléchir si on préfère se pencher "plus" sur AMR ou //
+- (LAURENT) Température adiabatique
 
 
