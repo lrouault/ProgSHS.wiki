@@ -13,7 +13,7 @@
 - Dans une ligne, lister que les variables qui ont un rapport commun (ie propriété du matériau / données de discrétisation ...)
 - Nom des variables en minuscules sauf pour les tableaux (première lettre en majusctule) et exeption (température T)
 - integer, dim :: ab
-- Variable i j k .. déclarer à la fin après saut de ligne  
+- Variable i j k .. déclarer à la fin 
 
 ## Fonction/Boucle/Condition :
 - Tout en minuscule (fonction aussi??)
