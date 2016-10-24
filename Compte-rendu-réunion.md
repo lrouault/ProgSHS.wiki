@@ -6,7 +6,7 @@
 - Réaction: 3Si + 2N2 -> Si3N4 + DrH
 - Réactif: poudre organisée en CFC ?
 - Gaz (N2) à 300 bar
-
+- Fibre anisotrope...
 # 20 / 10 / 2016
 ## Matériau:
 - 2 Matériaux avant et après le front
