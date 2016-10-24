@@ -1,3 +1,12 @@
+# 24 / 10 / 2016
+## But:
+- Quelle pourcentage de grains pour que la réaction se propage sans que la température dépasse la température max que peuvent atteindre les fibres.
+
+## Physique:
+- Réaction: 3Si + 2N2 -> Si3N4 + DrH
+- Réactif: poudre organisée en CFC ?
+- Gaz (N2) à 300 bar
+
 # 20 / 10 / 2016
 ## Matériau:
 - 2 Matériaux avant et après le front
