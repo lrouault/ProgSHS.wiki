@@ -1,9 +1,15 @@
-  N = Nx*Ny
+  N = Nx*Ny 
+
   Tmax = 10
+
   Ndisplay=10
+
   Niter = 100000
+
   Nmax = n+1
+
   epsilon = 1e-7
+
   Text=298
   Ea=200e+3
   R=8.3144621d+0
