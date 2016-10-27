@@ -21,3 +21,23 @@
   Q=287.2e+3
 
   Tad=850
+
+Nx=25
+
+Ny=25
+
+Lx=0.01
+
+Ly=0.01
+
+rho=1600.0
+
+cp=228.0
+
+lambda=22.0
+
+		dt = real(Tmax)/Niter
+
+		dx = Lx/(Nx+1)
+
+		dy = Ly/(Ny+1)
