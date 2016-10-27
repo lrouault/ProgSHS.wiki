@@ -36,8 +36,8 @@ cp=228.0
 
 lambda=22.0
 
-		dt = real(Tmax)/Niter
+dt = real(Tmax)/Niter
 
-		dx = Lx/(Nx+1)
+dx = Lx/(Nx+1)
 
-		dy = Ly/(Ny+1)
+dy = Ly/(Ny+1)
