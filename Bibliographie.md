@@ -2,6 +2,8 @@ AMR :
  
 https://tel.archives-ouvertes.fr/file/index/docid/109341/filename/these-delage-santacreu.pdf
 
+http://math.boisestate.edu/~calhoun/www_personal/research/amr_software/
+
 
 
 Eq chaleur VF Euler Implicite : 
